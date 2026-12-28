@@ -108,3 +108,11 @@ footer { border-top: 1px solid var(--border); color: var(--muted); margin: 1rem 
 main > .eyebrow { display: flex; align-items: center; gap: .9rem; }
 main > .eyebrow img { display: block; width: 3.2rem; height: 3.2rem; flex: none; border-radius: .65rem; }
 @media (max-width: 36rem) { main > .eyebrow img { width: 2.7rem; height: 2.7rem; } }
+
+
+/* Neutral information for existing installations; no product artwork. */
+:root { --bg:#f4f6f8; --surface:#fff; --text:#202b36; --muted:#465564; --heading:#243544; --link:#075a90; --gold:#657b8c; --gold-soft:#edf2f5; --border:#d4dde4; --banner:#283746; --banner-text:#fff; --banner-muted:#e7edf2; --shadow:none; }
+@media (prefers-color-scheme:dark) { :root { --bg:#18202a; --surface:#202b36; --text:#e7edf3; --muted:#c0ccd8; --heading:#f1f5f8; --link:#9bd4ff; --gold:#91a9bd; --gold-soft:#303d4b; --border:#495967; --banner:#283746; --banner-text:#fff; --banner-muted:#e7edf2; } }
+.hero { border-block-start-color:var(--gold); display:block; }
+.hero .eyebrow { color:var(--banner-muted); }
+.withdrawal-note { color:var(--muted); font-size:.9rem; margin:.6rem 0 1.2rem; }
