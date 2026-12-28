@@ -101,3 +101,10 @@ footer { border-top: 1px solid var(--border); color: var(--muted); margin: 1rem 
   .hero *, h1, h2, h3, a, .lead, .meta { color: #111 !important; }
   a { text-decoration: underline; }
 }
+
+/* Approved PagiNote app icon; decorative beside the readable brand name. */
+.mark { background: transparent; overflow: hidden; }
+.mark img { display: block; width: 100%; height: 100%; object-fit: contain; }
+main > .eyebrow { display: flex; align-items: center; gap: .9rem; }
+main > .eyebrow img { display: block; width: 3.2rem; height: 3.2rem; flex: none; border-radius: .65rem; }
+@media (max-width: 36rem) { main > .eyebrow img { width: 2.7rem; height: 2.7rem; } }
